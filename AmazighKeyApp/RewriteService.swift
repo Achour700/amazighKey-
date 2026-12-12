@@ -10,7 +10,7 @@ final class RewriteService {
     private var draining = false
 
     func processPending() async {
-        guard !draining else { return }
+        guard !draining, !isProcessing else { return }
         draining = true
         defer { draining = false }
         while !Task.isCancelled,
@@ -31,6 +31,7 @@ final class RewriteService {
         guard !text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty,
               !isProcessing else { return }
         latest = await rewrite(RewriteRequest(operation: operation, text: text))
+        await processPending()
     }
 
     private func rewrite(_ request: RewriteRequest) async -> RewriteResponse {

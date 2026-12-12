@@ -391,6 +391,7 @@ final class KeyboardViewController: UIInputViewController {
             try RewriteMailbox.send(request)
             pending = PendingRewrite(request: request, target: target)
             readyResponse = nil
+            render()
             showToast("Demande envoyée. Ouvrez AmazighKey si nécessaire.")
         } catch {
             showToast("Conteneur partagé inaccessible.")

@@ -145,5 +145,8 @@ private func relayDarwinNotification(
     _ name: CFNotificationName?, _ object: UnsafeRawPointer?, _ userInfo: CFDictionary?
 ) {
     guard let name else { return }
-    NotificationCenter.default.post(name: Notification.Name(name.rawValue as String), object: nil)
+    let signal = Notification.Name(name.rawValue as String)
+    DispatchQueue.main.async {
+        NotificationCenter.default.post(name: signal, object: nil)
+    }
 }
