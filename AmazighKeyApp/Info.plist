@@ -18,23 +18,8 @@
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
 	<string>$(MARKETING_VERSION)</string>
-	<key>CFBundleURLTypes</key>
-	<array>
-		<dict>
-			<key>CFBundleURLName</key>
-			<string>com.amazighkey.app</string>
-			<key>CFBundleURLSchemes</key>
-			<array>
-				<string>amazighkey</string>
-			</array>
-		</dict>
-	</array>
 	<key>CFBundleVersion</key>
 	<string>$(CURRENT_PROJECT_VERSION)</string>
-	<key>NSMicrophoneUsageDescription</key>
-	<string>AmazighKey utilise le microphone lorsque vous démarrez une dictée dans l’app.</string>
-	<key>NSSpeechRecognitionUsageDescription</key>
-	<string>AmazighKey transcrit votre dictée sur cet appareil.</string>
 	<key>UILaunchScreen</key>
 	<dict/>
 	<key>UISupportedInterfaceOrientations</key>

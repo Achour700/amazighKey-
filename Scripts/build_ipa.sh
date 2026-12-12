@@ -11,6 +11,14 @@ output="$(cd "$output" && pwd)"
 work="$(mktemp -d)"
 trap 'rm -rf "$work"' EXIT
 archive="$work/AmazighKey.xcarchive"
+# Keep the resource reproducible from the checked-in dictionaries.
+python3 "$project_root/Scripts/build_lexicon.py" \
+  --output "$project_root/AmazighKeyExtension/Resources/lexicon.sqlite" \
+  --source "fr=$project_root/Dictionaries/fr.tsv" \
+  --source "en=$project_root/Dictionaries/en.tsv" \
+  --source "kab=$project_root/Dictionaries/kab.tsv" \
+  --source "kab=$project_root/Dictionaries/kab-corpus.tsv"
+
 
 build=(
   xcodebuild archive

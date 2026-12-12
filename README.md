@@ -1,95 +1,43 @@
 # AmazighKey
 
-AmazighKey est un clavier iOS 26+ en Swift 6. Il réunit le français, l’anglais et le kabyle en alphabet latin sur une disposition AZERTY.
+Un clavier iOS 26+ inspiré du fonctionnement de SwiftKey sur Android : un seul **AZERTY**, avec français, anglais et kabyle en alphabet latin disponibles en même temps. Les suggestions restent locales. Les mots ne sont remplacés que lorsque l’utilisateur choisit une suggestion.
 
-## Ouvrir et installer
+## Activer le clavier
 
-1. Ouvrir [AmazighKey.xcodeproj](AmazighKey.xcodeproj) avec Xcode 26 ou plus récent.
-2. Choisir la même équipe Apple Developer pour les deux cibles. Les identifiants sont `com.amazighkey.app` et `com.amazighkey.app.keyboard`. Activer `group.com.amazighkey.shared` pour les deux App IDs. Si cette équipe utilise d’autres identifiants, synchroniser les réglages Xcode, les deux entitlements et `SharedContainer.identifier`.
-3. Exécuter le schéma `AmazighKeyApp` sur un appareil iOS 26+. Dans Réglages, ajouter AmazighKey via Général → Clavier → Claviers. Activer « Autoriser l’accès complet » pour les fonctions partagées.
+Une fois l’app installée, ouvrir **Réglages → Général → Clavier → Claviers → Ajouter un clavier → AmazighKey**. Dans Notes, Messages ou une autre app, maintenir la touche globe et choisir **AmazighKey**. L’app principale ne sert qu’à expliquer l’activation et à fournir un champ d’essai. iOS garde son propre clavier dans les champs protégés et les apps peuvent refuser les claviers tiers.
 
-## IPA
+- Rangée de chiffres sur l’AZERTY; panneaux ponctuation, symboles et émojis courants via les touches du bas.
+- Maintenir une lettre et glisser sur sa variante pour l’insérer. Par exemple E → é ou ɛ, G → ɣ ou ǧ. Les variantes sont aussi disponibles comme actions VoiceOver.
+- Majuscules en début de phrase selon les réglages du champ, double appui sur la touche Maj pour les verrouiller et appui long sur Effacer pour répéter la suppression.
+- Les trois lexiques internes sont consultés ensemble. Les complétions françaises et anglaises peuvent aussi s’appuyer sur les dictionnaires iOS disponibles. En kabyle, le lexique inclut 15 000 formes du corpus et une liste d’amorçage.
+- L’accès complet n’est pas requis pour taper et obtenir des suggestions. Si l’utilisateur le choisit, la base de mots appris est locale, dans l’App Group. Il n’y a aucun appel réseau dans le clavier.
 
-Le workflow [Build iOS IPA](../../actions/workflows/ipa.yml) compile pour un appareil iOS et publie le fichier `AmazighKey-unsigned.ipa` comme artefact GitHub Actions. L’IPA non signé contient l’app et l’extension arm64. Pour installer sur iPhone, exporter un IPA signé avec les profils Apple Developer des deux cibles et le même App Group.
+Voir [les sources du lexique et leurs licences](Dictionaries/SOURCES.md).
+
+## Construire et signer
+
+Le workflow **Build iOS IPA** valide le lexique et génère un IPA non signé. Pour une compilation locale, utiliser Xcode 26+ :
 
 ```bash
-# Depuis un Mac avec Xcode 26+, générer une archive IPA non signée.
 Scripts/build_ipa.sh
-
-# Exporter un IPA signé avec un fichier ExportOptions.plist adapté à la distribution.
-AMAZIGHKEY_DEVELOPMENT_TEAM=VOTRE_EQUIPE \
-  Scripts/build_ipa.sh build /chemin/vers/ExportOptions.plist
 ```
 
-Le Mac doit avoir accès au certificat et aux profils appropriés. L’export est également possible depuis Organizer après Product → Archive.
-
-## Comportement
-
-- **Clavier.** Un appui prolongé ouvre les variantes au-dessus de la touche. Glisser sur un caractère puis relâcher pour l’insérer. La touche **Ɛɣ** donne accès aux dix lettres kabyles. VoiceOver expose les variantes comme actions de la touche.
-- **Suggestions.** Les trois dictionnaires sont interrogés ensemble. Les corrections à une édition figurent dans les suggestions. L’utilisateur choisit quand remplacer le mot. Une validation par séparateur ou par suggestion enregistre le mot et le bigramme localement si l’accès complet est actif. Les scores et fréquences de départ sont indicatifs.
-- **Apple Intelligence.** Le menu **Texte** envoie uniquement la sélection ou la fin de phrase visible au clavier. L’app traite la demande quand elle est active. Si iOS refuse l’ouverture par le clavier, ouvrir AmazighKey depuis l’écran d’accueil et revenir au champ. Le clavier valide le document et son contexte avant le remplacement. Si le champ a changé, le résultat est copié. Si iOS a recréé l’extension, le dernier résultat de la session de l’app peut être copié depuis l’onglet **Texte**. Les notifications Darwin servent de signal et les requêtes persistent dans l’App Group. Le service protège les mots comportant des caractères kabyles distinctifs et un petit lexique explicite. Les autres termes dépendent du modèle. En mode dégradé, la ponctuation finale est ajoutée pour **Ponctuer**. Les autres actions renvoient le texte avec un message d’indisponibilité.
-- **Presse-papiers.** Importer le contenu courant dans l’app ou activer la surveillance pendant que l’app est au premier plan. iOS peut demander une autorisation de collage. La grille du clavier conserve jusqu’à 30 entrées. Les images PNG/JPEG conservent leurs données brutes jusqu’à 8 Mio par entrée. Les `UIImage` sans représentation PNG/JPEG sont encodées. La grille ne décode que les miniatures, chacune d’au plus 300 px. Toucher une image la copie dans le presse-papiers local de l’appareil, puis utiliser **Coller** dans l’app de destination.
-- **Dictée.** Apple réserve l’accès au microphone hors des extensions de clavier. La capture utilise `AVAudioEngine` et `SFSpeechAudioBufferRecognitionRequest` dans l’app hôte avec reconnaissance sur l’appareil. Après **Envoyer au clavier**, toucher l’entrée **Dictée** dans **Collages**. La dictée exige un modèle audio compatible. Le français et l’anglais sont configurés. La capture s’arrête quand l’app passe en arrière-plan, en cas d’interruption audio ou après 60 secondes. [Guide Apple des claviers tiers](https://developer.apple.com/library/archive/documentation/General/Conceptual/ExtensibilityPG/CustomKeyboard.html)
-
-## Dictionnaires
-
-Les listes d’exemple sont courtes. Pour déployer un lexique complet, importer des données avec une licence compatible. Le script accepte un fichier TSV `word<TAB>frequency` avec en-tête facultatif ou un tableau JSON de chaînes ou d’objets `{"word":"azul","frequency":950}`. Une colonne de fréquence absente vaut `1`. Plusieurs sources par langue sont possibles. Les mots sont dédupliqués par langue et normalisés en NFC. Un export de Wiktionary ou d’un dictionnaire Dallet doit d’abord être mis sous cette forme.
+Le script regénère le lexique avant de lancer Xcode. Pour exécuter directement le projet sans passer par le script, construire d’abord la même ressource :
 
 ```bash
 python3 Scripts/build_lexicon.py \
   --output AmazighKeyExtension/Resources/lexicon.sqlite \
-  --source fr=Dictionaries/fr.tsv \
-  --source en=Dictionaries/en.tsv \
-  --source kab=Dictionaries/kab.tsv
+  --source fr=Dictionaries/fr.tsv --source en=Dictionaries/en.tsv \
+  --source kab=Dictionaries/kab.tsv --source kab=Dictionaries/kab-corpus.tsv
 ```
 
-La sortie est remplacée atomiquement. Le dictionnaire est ouvert en lecture seule. La base personnelle dans l’App Group utilise WAL et une transaction unique pour mettre à jour le mot et le bigramme.
+Pour installer sur iPhone, signer l’app (`com.amazighkey.app`) et l’extension (`com.amazighkey.app.keyboard`) avec la même équipe Apple et les profils de provisionnement appropriés. Les deux cibles utilisent `group.com.amazighkey.shared` pour l’apprentissage optionnel. Si l’équipe nécessite d’autres identifiants, synchroniser les réglages Xcode, les entitlements et `SharedContainer.identifier`.
 
-## Budget de l’extension
-
-La limite de **45 Mo** et la cible de **5 ms** doivent être mesurées sur iPhone avec le lexique final. Les caches de pages SQLite sont limités à 384 Kio par connexion. Les suggestions utilisent des plages ou tables indexées avec résultats bornés. L’extension grossit sa mémoire de façon ponctuelle lors du transfert d’une image. L’app hôte exécute la dictée, la réduction des images et le modèle Foundation Models.
-
-Dans Instruments, cibler le processus `AmazighKeyExtension`. Observer **Physical Footprint** au lancement, en saisie soutenue, lors d’appuis longs, pendant le défilement de 30 images et lors de la copie d’un original de 8 Mio. Consulter les intervalles **Suggestions** sous le sous-système `com.amazighkey` pour mesurer latence froide et latences p50, p95 et p99.
-
-## Arborescence
-
-```text
-.github/workflows/ipa.yml
-.gitignore
-AmazighKey.xcodeproj/
-  project.pbxproj
-  xcshareddata/xcschemes/AmazighKeyApp.xcscheme
-AmazighKeyApp/
-  AmazighKeyApp.swift
-  AmazighKeyApp.entitlements
-  Info.plist
-  Assets.xcassets/
-    Contents.json
-    AppIcon.appiconset/{Contents.json,AppIcon.png}
-  PasteboardMonitor.swift
-  RewriteService.swift
-  SpeechDictation.swift
-AmazighKeyExtension/
-  AmazighKeyExtension.entitlements
-  Info.plist
-  AccentPopup.swift
-  ClipboardGrid.swift
-  KeyboardViewController.swift
-  Lexicon.swift
-  SQLite.swift
-  WordContext.swift
-  Resources/lexicon.sqlite
-Shared/
-  ClipboardStore.swift
-  DictationTransfer.swift
-  RewriteMailbox.swift
-  SharedContainer.swift
-Scripts/
-  build_ipa.sh
-  build_lexicon.py
-Dictionaries/
-  fr.tsv
-  en.tsv
-  kab.tsv
-README.md
+```bash
+AMAZIGHKEY_DEVELOPMENT_TEAM=VOTRE_EQUIPE \
+  Scripts/build_ipa.sh build /chemin/vers/ExportOptions.plist
 ```
+
+## Vérifier sur iPhone
+
+Dans Notes, sélectionner **AmazighKey** avec le globe. Sans changer de langue, essayer `bon`, `hel` et `azu` : chercher respectivement **bonjour**, **hello**, **azul**. Vérifier `ɛ` et `ɣ` par appui-glissé, puis la ponctuation, la suppression répétée et le verrouillage des majuscules. Vérifier portrait/paysage et modes clair/sombre. Les objectifs de **45 Mo** et **5 ms** ne sont pas des mesures : vérifier Physical Footprint et les intervalles Suggestions dans Instruments sur l’iPhone avec le lexique final, y compris les complétions iOS.

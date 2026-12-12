@@ -2,7 +2,7 @@ name: Build iOS IPA
 
 on:
   push:
-    branches: [main]
+    branches: [main, feature/clavier-azerty-trilingue]
   workflow_dispatch:
 
 permissions:
@@ -18,6 +18,8 @@ jobs:
         run: |
           xcodebuild -version
           xcrun --sdk iphoneos --show-sdk-version
+      - name: Validate bundled dictionary
+        run: python3 Scripts/test_lexicon.py
       - name: Archive app and keyboard
         run: Scripts/build_ipa.sh
       - name: Upload unsigned IPA

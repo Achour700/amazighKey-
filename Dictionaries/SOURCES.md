@@ -1,0 +1,4 @@
+# Sources du dictionnaire
+
+- `fr.tsv`, `en.tsv`, `kab.tsv` : listes d’amorçage du projet AmazighKey.
+- `kab-corpus.tsv` : adaptation de la configuration **pronunciations** de [KabLex, AƔBALU](https://huggingface.co/datasets/agbalu/KabLex/tree/cc0fa3690336d788d1b8031e3d04912abc6f1cef), distribuée sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source amont : [boffire/kabyle-g2p-training-data](https://huggingface.co/datasets/boffire/kabyle-g2p-training-data), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Modifications : seul le mot est conservé; variantes et phonèmes supprimés, comptes d’observations additionnés et plafonnés à 1000, minuscules/NFC, filtre de caractères latins, dédoublonnage et sélection des 15 000 premières entrées. Le compte est un indicateur du corpus, pas une fréquence générale.
