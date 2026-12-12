@@ -1,0 +1,576 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 60;
+	objects = {
+		70FF2988E4614AA5A2F314E4 /* AmazighKeyApp 23AA09409F79B8CDFC10BDF8 */ = {
+			isa = PBXBuildFile;
+			fileRef = 23AA09409F79B8CDFC10BDF8;
+		};
+		2096B4A4A96E71D12A74907F /* AmazighKeyApp 247D7940030CD7D989916896 */ = {
+			isa = PBXBuildFile;
+			fileRef = 247D7940030CD7D989916896;
+		};
+		241ECD360B49FB17EA517F3A /* AmazighKeyApp 28AAD1477D5182D66D4B03B3 */ = {
+			isa = PBXBuildFile;
+			fileRef = 28AAD1477D5182D66D4B03B3;
+		};
+		4AFB34389405893955275AD3 /* AmazighKeyApp 47810872C1004188B278BFE7 */ = {
+			isa = PBXBuildFile;
+			fileRef = 47810872C1004188B278BFE7;
+		};
+		28E0F98EA331E90919D968D4 /* AmazighKeyApp 4989AC1F990B466728410CF8 */ = {
+			isa = PBXBuildFile;
+			fileRef = 4989AC1F990B466728410CF8;
+		};
+		7A77EA1D6D2AD268227B68E0 /* AmazighKeyApp 5C6C6A95C8CF121FB3CD6868 */ = {
+			isa = PBXBuildFile;
+			fileRef = 5C6C6A95C8CF121FB3CD6868;
+		};
+		37C98551C013936211EB9079 /* AmazighKeyApp 718DDB65D3024510C77AA2E9 */ = {
+			isa = PBXBuildFile;
+			fileRef = 718DDB65D3024510C77AA2E9;
+		};
+		D970BA63932357E9831C45A4 /* AmazighKeyApp 8FCB6D954D09F02644CEE2BD */ = {
+			isa = PBXBuildFile;
+			fileRef = 8FCB6D954D09F02644CEE2BD;
+		};
+		58D822ED3858DD5451ABDF8C /* AmazighKeyApp A73E53A700D0E9A309667B7D */ = {
+			isa = PBXBuildFile;
+			fileRef = A73E53A700D0E9A309667B7D;
+		};
+		C3FDAAAEA78742199027F367 /* AmazighKeyApp CED61FB1108EC0D9F3AD0CBA */ = {
+			isa = PBXBuildFile;
+			fileRef = CED61FB1108EC0D9F3AD0CBA;
+			settings = {
+				ATTRIBUTES = (
+					RemoveHeadersOnCopy,
+				);
+			};
+		};
+		6AC173A2FB2F6BF4E67AA055 /* AmazighKeyExtension 247D7940030CD7D989916896 */ = {
+			isa = PBXBuildFile;
+			fileRef = 247D7940030CD7D989916896;
+		};
+		831A9AA0522405318877FFA6 /* AmazighKeyExtension 4989AC1F990B466728410CF8 */ = {
+			isa = PBXBuildFile;
+			fileRef = 4989AC1F990B466728410CF8;
+		};
+		7B0C798243D6AE5C90956418 /* AmazighKeyExtension 52ECB6DE8179D725F41C82C4 */ = {
+			isa = PBXBuildFile;
+			fileRef = 52ECB6DE8179D725F41C82C4;
+		};
+		86813850C985EEB718D67361 /* AmazighKeyExtension 59914964666D5D84DF7B604A */ = {
+			isa = PBXBuildFile;
+			fileRef = 59914964666D5D84DF7B604A;
+		};
+		8876104E92A2F6C9476797F0 /* AmazighKeyExtension 618483927F198EAA09C47DCA */ = {
+			isa = PBXBuildFile;
+			fileRef = 618483927F198EAA09C47DCA;
+		};
+		FC921BA6653861944C9FAA11 /* AmazighKeyExtension 8FCB6D954D09F02644CEE2BD */ = {
+			isa = PBXBuildFile;
+			fileRef = 8FCB6D954D09F02644CEE2BD;
+		};
+		D461704F64F2532F6C00BF21 /* AmazighKeyExtension 90584D251004974E383F4BE7 */ = {
+			isa = PBXBuildFile;
+			fileRef = 90584D251004974E383F4BE7;
+		};
+		A15F4427D89D0AB36E4B8F20 /* AmazighKeyExtension 9F89F0A3B3D90B28064FB4B7 */ = {
+			isa = PBXBuildFile;
+			fileRef = 9F89F0A3B3D90B28064FB4B7;
+		};
+		2E916B34C638E93702744817 /* AmazighKeyExtension A73E53A700D0E9A309667B7D */ = {
+			isa = PBXBuildFile;
+			fileRef = A73E53A700D0E9A309667B7D;
+		};
+		88FC94A17946C60656AD23AF /* AmazighKeyExtension AD36699A5E03306F86D6C4CC */ = {
+			isa = PBXBuildFile;
+			fileRef = AD36699A5E03306F86D6C4CC;
+		};
+		670532E3A4A316EAEF9B8675 /* AmazighKeyExtension AF01CB6C2068DF441EFA59F8 */ = {
+			isa = PBXBuildFile;
+			fileRef = AF01CB6C2068DF441EFA59F8;
+		};
+		5A0A000B30398D6CB43B44D2 /* AmazighKeyExtension DC7C41E6FA6354FCC4F02A54 */ = {
+			isa = PBXBuildFile;
+			fileRef = DC7C41E6FA6354FCC4F02A54;
+		};
+		693EBA92582023AEDD2DD8F7 /* Extension Proxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F6F4DA8D93E88A08220E03B7;
+			proxyType = 1;
+			remoteGlobalIDString = 1EF4FCF81E4D62A4BCEF5B2A;
+			remoteInfo = AmazighKeyExtension;
+		};
+		BE489A7AE058B482CE15F25D /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C3FDAAAEA78742199027F367,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			name = "Embed App Extensions";
+		};
+		06B3343B6F556393E100E1FC /* AmazighKeyApp.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = "AmazighKeyApp.app";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		FF625BE700164DD7BC8C5B75 /* AmazighKeyApp.entitlements */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.entitlements;
+			path = "AmazighKeyApp.entitlements";
+			sourceTree = "<group>";
+		};
+		718DDB65D3024510C77AA2E9 /* AmazighKeyApp/AmazighKeyApp.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "AmazighKeyApp.swift";
+			sourceTree = "<group>";
+		};
+		962D74B74DCC3C93B5D1F1E6 /* AmazighKeyApp/Info.plist */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = "Info.plist";
+			sourceTree = "<group>";
+		};
+		23AA09409F79B8CDFC10BDF8 /* AmazighKeyApp/PasteboardMonitor.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "PasteboardMonitor.swift";
+			sourceTree = "<group>";
+		};
+		5C6C6A95C8CF121FB3CD6868 /* AmazighKeyApp/RewriteService.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "RewriteService.swift";
+			sourceTree = "<group>";
+		};
+		47810872C1004188B278BFE7 /* AmazighKeyApp/SpeechDictation.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "SpeechDictation.swift";
+			sourceTree = "<group>";
+		};
+		CED61FB1108EC0D9F3AD0CBA /* AmazighKeyExtension.appex */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.app-extension;
+			includeInIndex = 0;
+			path = "AmazighKeyExtension.appex";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		0FBD5CD6772D3F452BE04282 /* AmazighKeyExtension.entitlements */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.entitlements;
+			path = "AmazighKeyExtension.entitlements";
+			sourceTree = "<group>";
+		};
+		90584D251004974E383F4BE7 /* AmazighKeyExtension/AccentPopup.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "AccentPopup.swift";
+			sourceTree = "<group>";
+		};
+		9F89F0A3B3D90B28064FB4B7 /* AmazighKeyExtension/ClipboardGrid.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "ClipboardGrid.swift";
+			sourceTree = "<group>";
+		};
+		72EC20332E1391D2B6B3D72B /* AmazighKeyExtension/Info.plist */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = "Info.plist";
+			sourceTree = "<group>";
+		};
+		AF01CB6C2068DF441EFA59F8 /* AmazighKeyExtension/KeyboardViewController.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "KeyboardViewController.swift";
+			sourceTree = "<group>";
+		};
+		52ECB6DE8179D725F41C82C4 /* AmazighKeyExtension/Lexicon.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "Lexicon.swift";
+			sourceTree = "<group>";
+		};
+		59914964666D5D84DF7B604A /* AmazighKeyExtension/SQLite.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "SQLite.swift";
+			sourceTree = "<group>";
+		};
+		DC7C41E6FA6354FCC4F02A54 /* AmazighKeyExtension/WordContext.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "WordContext.swift";
+			sourceTree = "<group>";
+		};
+		28AAD1477D5182D66D4B03B3 /* Assets.xcassets */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder.assetcatalog;
+			path = "Assets.xcassets";
+			sourceTree = "<group>";
+		};
+		A73E53A700D0E9A309667B7D /* Shared/ClipboardStore.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "ClipboardStore.swift";
+			sourceTree = "<group>";
+		};
+		8FCB6D954D09F02644CEE2BD /* Shared/DictationTransfer.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "DictationTransfer.swift";
+			sourceTree = "<group>";
+		};
+		247D7940030CD7D989916896 /* Shared/RewriteMailbox.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "RewriteMailbox.swift";
+			sourceTree = "<group>";
+		};
+		4989AC1F990B466728410CF8 /* Shared/SharedContainer.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "SharedContainer.swift";
+			sourceTree = "<group>";
+		};
+		618483927F198EAA09C47DCA /* lexicon.sqlite */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = file;
+			path = "lexicon.sqlite";
+			sourceTree = "<group>";
+		};
+		AD36699A5E03306F86D6C4CC /* libsqlite3.tbd */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.text-based-dylib-definition;
+			name = libsqlite3.tbd;
+			path = usr/lib/libsqlite3.tbd;
+			sourceTree = SDKROOT;
+		};
+		B58E32544158BDC893BA5B2D /* AmazighKeyApp frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		631FB408BF5D67A27321167E /* AmazighKeyExtension frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				88FC94A17946C60656AD23AF,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF39DD055C3EF8226FBE929D /* Frameworks */ = {
+			isa = PBXGroup;
+			name = Frameworks;
+			children = (
+				AD36699A5E03306F86D6C4CC,
+			);
+			sourceTree = "<group>";
+		};
+		62BCE9422FF2D14F69AB80A1 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				07EF894AA3FF58D7DA9BB762,
+				1EF4FCF81E4D62A4BCEF5B2A,
+				50D0D8DD11A959484CB838E0,
+				AF39DD055C3EF8226FBE929D,
+				FE0A091FDBFB3E9C31B7A1BD,
+			);
+			sourceTree = "<group>";
+		};
+		FE0A091FDBFB3E9C31B7A1BD /* Products */ = {
+			isa = PBXGroup;
+			name = Products;
+			children = (
+				06B3343B6F556393E100E1FC,
+				CED61FB1108EC0D9F3AD0CBA,
+			);
+			sourceTree = "<group>";
+		};
+		87DF60DE337FB58864343E39 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				618483927F198EAA09C47DCA,
+			);
+			path = "Resources";
+			sourceTree = "<group>";
+		};
+		50D0D8DD11A959484CB838E0 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				A73E53A700D0E9A309667B7D,
+				8FCB6D954D09F02644CEE2BD,
+				247D7940030CD7D989916896,
+				4989AC1F990B466728410CF8,
+			);
+			path = "Shared";
+			sourceTree = "<group>";
+		};
+		07EF894AA3FF58D7DA9BB762 /* AmazighKeyApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 63B103C490A575E838DB7332;
+			buildPhases = (
+				B6947782625D9F2A2AD816A1,
+				B58E32544158BDC893BA5B2D,
+				5800E03B51D99AA686338955,
+				BE489A7AE058B482CE15F25D,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BBE0642742DDD5D4F80507FF,
+			);
+			name = AmazighKeyApp;
+			productName = AmazighKeyApp;
+			productReference = 06B3343B6F556393E100E1FC;
+			productType = "com.apple.product-type.application";
+		};
+		1EF4FCF81E4D62A4BCEF5B2A /* AmazighKeyExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 42FEB3258DA8369CEABB9D50;
+			buildPhases = (
+				7E5BF5F8319BD9A9B1CA3A46,
+				631FB408BF5D67A27321167E,
+				2CD794CDEB69EE7DF1154D00,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AmazighKeyExtension;
+			productName = AmazighKeyExtension;
+			productReference = CED61FB1108EC0D9F3AD0CBA;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F6F4DA8D93E88A08220E03B7 /* Project */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					07EF894AA3FF58D7DA9BB762 = {
+						CreatedOnToolsVersion = 26.0;
+						SystemCapabilities = {
+							com.apple.ApplicationGroups.iOS = {
+								enabled = 1;
+							};
+						};
+					};
+					1EF4FCF81E4D62A4BCEF5B2A = {
+						CreatedOnToolsVersion = 26.0;
+						SystemCapabilities = {
+							com.apple.ApplicationGroups.iOS = {
+								enabled = 1;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = 52382992B572ED175561B3B2;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				fr,
+				en,
+				Base,
+			);
+			mainGroup = 62BCE9422FF2D14F69AB80A1;
+			productRefGroup = FE0A091FDBFB3E9C31B7A1BD;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				07EF894AA3FF58D7DA9BB762,
+				1EF4FCF81E4D62A4BCEF5B2A,
+			);
+		};
+		5800E03B51D99AA686338955 /* AmazighKeyApp resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				241ECD360B49FB17EA517F3A,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2CD794CDEB69EE7DF1154D00 /* AmazighKeyExtension resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8876104E92A2F6C9476797F0,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B6947782625D9F2A2AD816A1 /* AmazighKeyApp sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				37C98551C013936211EB9079,
+				70FF2988E4614AA5A2F314E4,
+				7A77EA1D6D2AD268227B68E0,
+				4AFB34389405893955275AD3,
+				58D822ED3858DD5451ABDF8C,
+				D970BA63932357E9831C45A4,
+				2096B4A4A96E71D12A74907F,
+				28E0F98EA331E90919D968D4,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E5BF5F8319BD9A9B1CA3A46 /* AmazighKeyExtension sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D461704F64F2532F6C00BF21,
+				A15F4427D89D0AB36E4B8F20,
+				670532E3A4A316EAEF9B8675,
+				7B0C798243D6AE5C90956418,
+				86813850C985EEB718D67361,
+				5A0A000B30398D6CB43B44D2,
+				2E916B34C638E93702744817,
+				FC921BA6653861944C9FAA11,
+				6AC173A2FB2F6BF4E67AA055,
+				831A9AA0522405318877FFA6,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BBE0642742DDD5D4F80507FF /* Extension Dependency */ = {
+			isa = PBXTargetDependency;
+			target = 1EF4FCF81E4D62A4BCEF5B2A;
+			targetProxy = 693EBA92582023AEDD2DD8F7;
+		};
+		04A83BC40B702EF29CC7C96F /* AmazighKeyApp Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "AmazighKeyApp/AmazighKeyApp.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "AmazighKeyApp/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.amazighkey.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+			};
+			name = "Debug";
+		};
+		CB6235E68A2351102FDA3BC0 /* AmazighKeyApp Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "AmazighKeyApp/AmazighKeyApp.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "AmazighKeyApp/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.amazighkey.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			};
+			name = "Release";
+		};
+		F1F698F159587017297CDA64 /* AmazighKeyExtension Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "AmazighKeyExtension/AmazighKeyExtension.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "AmazighKeyExtension/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.amazighkey.app.keyboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+			};
+			name = "Debug";
+		};
+		665E4ECCB3DCCDB202ECDA03 /* AmazighKeyExtension Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "AmazighKeyExtension/AmazighKeyExtension.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "AmazighKeyExtension/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.amazighkey.app.keyboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			};
+			name = "Release";
+		};
+		40609A412964FFB79DAE9C3A /* Project Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+			};
+			name = "Debug";
+		};
+		24B7DFA423B1C8A2130AE03E /* Project Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = "Release";
+		};
+		63B103C490A575E838DB7332 /* AmazighKeyApp Configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				04A83BC40B702EF29CC7C96F,
+				CB6235E68A2351102FDA3BC0,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		42FEB3258DA8369CEABB9D50 /* AmazighKeyExtension Configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1F698F159587017297CDA64,
+				665E4ECCB3DCCDB202ECDA03,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		52382992B572ED175561B3B2 /* Project Configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				40609A412964FFB79DAE9C3A,
+				24B7DFA423B1C8A2130AE03E,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = F6F4DA8D93E88A08220E03B7 /* Project */;
+}
