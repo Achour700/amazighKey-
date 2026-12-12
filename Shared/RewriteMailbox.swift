@@ -110,10 +110,9 @@ enum RewriteMailbox {
         let observer = Unmanaged.passUnretained(NotificationCenter.default).toOpaque()
         let center = CFNotificationCenterGetDarwinNotifyCenter()
         for name in [requestSignal, responseSignal] {
-            CFNotificationCenterAddObserver(center, observer, { _, _, name, _, _ in
-                guard let name else { return }
-                NotificationCenter.default.post(name: Notification.Name(name.rawValue as String), object: nil)
-            }, name as CFString, nil, .deliverImmediately)
+            CFNotificationCenterAddObserver(
+                center, observer, relayDarwinNotification, name as CFString, nil, .deliverImmediately
+            )
         }
     }()
 
@@ -139,4 +138,12 @@ enum RewriteMailbox {
             }
         }
     }
+}
+
+private func relayDarwinNotification(
+    _ center: CFNotificationCenter?, _ observer: UnsafeMutableRawPointer?,
+    _ name: CFNotificationName?, _ object: UnsafeRawPointer?, _ userInfo: CFDictionary?
+) {
+    guard let name else { return }
+    NotificationCenter.default.post(name: Notification.Name(name.rawValue as String), object: nil)
 }

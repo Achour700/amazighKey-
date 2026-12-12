@@ -271,6 +271,36 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		3079F1848D987FF4CE13687A /* AmazighKeyApp Group */ = {
+			isa = PBXGroup;
+			children = (
+				718DDB65D3024510C77AA2E9,
+				23AA09409F79B8CDFC10BDF8,
+				5C6C6A95C8CF121FB3CD6868,
+				47810872C1004188B278BFE7,
+				962D74B74DCC3C93B5D1F1E6,
+				FF625BE700164DD7BC8C5B75,
+				28AAD1477D5182D66D4B03B3,
+			);
+			path = "AmazighKeyApp";
+			sourceTree = "<group>";
+		};
+		DBA2A05439F36DAB2415071E /* AmazighKeyExtension Group */ = {
+			isa = PBXGroup;
+			children = (
+				90584D251004974E383F4BE7,
+				9F89F0A3B3D90B28064FB4B7,
+				AF01CB6C2068DF441EFA59F8,
+				52ECB6DE8179D725F41C82C4,
+				59914964666D5D84DF7B604A,
+				DC7C41E6FA6354FCC4F02A54,
+				72EC20332E1391D2B6B3D72B,
+				0FBD5CD6772D3F452BE04282,
+				540A2D7A0AE275E9F2EB7D79,
+			);
+			path = "AmazighKeyExtension";
+			sourceTree = "<group>";
+		};
 		AF39DD055C3EF8226FBE929D /* Frameworks */ = {
 			isa = PBXGroup;
 			name = Frameworks;
@@ -279,12 +309,12 @@
 			);
 			sourceTree = "<group>";
 		};
-		62BCE9422FF2D14F69AB80A1 /* Main */ = {
+		C649629229F6187C3D12CE69 /* Main Group */ = {
 			isa = PBXGroup;
 			children = (
-				07EF894AA3FF58D7DA9BB762,
-				1EF4FCF81E4D62A4BCEF5B2A,
-				50D0D8DD11A959484CB838E0,
+				3079F1848D987FF4CE13687A,
+				DBA2A05439F36DAB2415071E,
+				81040361465CB951C4A62EEB,
 				AF39DD055C3EF8226FBE929D,
 				FE0A091FDBFB3E9C31B7A1BD,
 			);
@@ -299,7 +329,7 @@
 			);
 			sourceTree = "<group>";
 		};
-		87DF60DE337FB58864343E39 /* Resources */ = {
+		540A2D7A0AE275E9F2EB7D79 /* Resources Group */ = {
 			isa = PBXGroup;
 			children = (
 				618483927F198EAA09C47DCA,
@@ -307,7 +337,7 @@
 			path = "Resources";
 			sourceTree = "<group>";
 		};
-		50D0D8DD11A959484CB838E0 /* Shared */ = {
+		81040361465CB951C4A62EEB /* Shared Group */ = {
 			isa = PBXGroup;
 			children = (
 				A73E53A700D0E9A309667B7D,
@@ -387,7 +417,7 @@
 				en,
 				Base,
 			);
-			mainGroup = 62BCE9422FF2D14F69AB80A1;
+			mainGroup = C649629229F6187C3D12CE69;
 			productRefGroup = FE0A091FDBFB3E9C31B7A1BD;
 			projectDirPath = "";
 			projectRoot = "";
